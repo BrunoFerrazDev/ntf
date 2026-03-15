@@ -1,0 +1,7 @@
+
+CREATE TABLE nota_fiscal (
+ id BIGINT AUTO_INCREMENT PRIMARY KEY,
+ cliente VARCHAR(100),
+ produto VARCHAR(100),
+ valor DOUBLE
+);
